@@ -137,9 +137,11 @@ Inverse kinematics (DH parameters) · ISO 10218 robot safety
 
 ### `08 // EXPERIENCE`
 
-- 🛠️ **Intern, BTouch Technologies:** 3D-printed prosthetic devices
-- 🏭 **Intern, Tony Engineering:** industrial engineering exposure
-- ⚙️ **Trainee, Kiwi Cottonspin Mill (3 weeks):** plastic injection moulding
+- 🦾 Intern, BTouch Technologies: Worked on 3D-printed prosthetic devices, exploring EMG and gyroscope sensor integration, embedded control and assistive robotics.
+- 🏭 Intern, Tony Engineering: Gained industrial engineering exposure, observing manufacturing processes, engineering practices and shop-floor operations.
+- ⚙️ Industrial Trainee, Kiwi Cottonspin Mill (3 Weeks): Hands-on industrial exposure across:
+  - Auto Corner Maintenance: Exposure to machinery maintenance and troubleshooting.
+  - Electrical Department: Observed industrial electrical systems, maintenance and control operations.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,100:FFC857" width="100%" />
 
