@@ -67,7 +67,7 @@
 - 🔍 Debugged coil pairing and driver current settings with bottom-up testing
 - 🔄 Now: PC ↔ Arduino Mega 2560 serial control for a single-controller variant
 - 🚀 Next: inverse kinematics (DH), ROS2, ISO 10218 safety
-- 🟡 Status: in progress
+
 ### `05 // FLAGSHIP PROJECT`
 
 ## 🦾 B.Touch – EMG & Gyroscope-Based Smart Prosthetic Arm
@@ -80,7 +80,7 @@
 - 🧱 Designed and iterated the prosthetic structure using SolidWorks and 3D printing
 - 🔬 Explored sensor integration, signal processing, actuator control and ergonomic design for affordable assistive robotics
 - 🚀 Next: EMG signal calibration, sensor fusion, real-time gesture classification and adaptive grip control
-- 🟡 Status: in progress
+
 
 <!-- ADD HERE when ready: demo video link, wiring diagram image, repo link -->
 
@@ -92,16 +92,16 @@
 
 ### `06 // MORE PROJECTS`
 
-🟢 Demonstrated · 🟡 In progress · 🟠 Exploratory
 
-- 🏁 **Line Follower (e-Yantra)** 🟡: 5-sensor array, tuned PID, Q-learning in CoppeliaSim + Python
-- 🚚 **Autonomous Mobile Robot** 🟡: geared DC drivetrain, LiFePO4 power, fuse → E-stop → switch safety chain
-- 🎛️ **PID Motor Speed Control** 🟡: encoder feedback holding a target RPM, results published only after testing
-- 🖐️ **Prosthetic Hand** 🟢: servo-driven, 3D-printed fingers, multiple grips
-- 🌾 **Crop Drop Bot** 🟢: autonomous delivery robot
-- 🧩 **Maze Solver** 🟢: IR-sensor maze navigation
-- 🔐 **Certify Secure** 🟢: Python verification system with authentication
-- 💪 **EMG Gesture Control** 🟠: ESP32 muscle-signal gestures driving a servo
+
+- 🏁 **Line Follower (e-Yantra)** : 5-sensor array, tuned PID, Q-learning in CoppeliaSim + Python
+- 🚚 **Autonomous Mobile Robot** : geared DC drivetrain, LiFePO4 power, fuse → E-stop → switch safety chain
+- 🎛️ **PID Motor Speed Control** : encoder feedback holding a target RPM, results published only after testing
+- 🖐️ **Prosthetic Hand** : servo-driven, 3D-printed fingers, multiple grips
+- 🌾 **Crop Drop Bot** : autonomous delivery robot
+- 🧩 **Maze Solver** : IR-sensor maze navigation
+- 🔐 **Certify Secure** : Python verification system with authentication
+- 💪 **EMG Gesture Control** : ESP32 muscle-signal gestures driving a servo
 
 <!-- WHEN THE PID REPO IS PUBLIC, uncomment this to show it as a featured card:
 <a href="https://github.com/danielcharles12210-dot/pid-dc-motor-speed-control">
