@@ -68,6 +68,19 @@
 - 🔄 Now: PC ↔ Arduino Mega 2560 serial control for a single-controller variant
 - 🚀 Next: inverse kinematics (DH), ROS2, ISO 10218 safety
 - 🟡 Status: in progress
+### `05 // FLAGSHIP PROJECT`
+
+## 🦾 B.Touch – EMG & Gyroscope-Based Smart Prosthetic Arm
+
+- 🎯 Developed a low-cost, assistive prosthetic hand integrating **EMG muscle signals and gyroscope-based motion sensing** for intuitive user control
+- 🧠 Integrated EMG sensing (DFRobot OYMotion) to detect muscle activity and translate biological signals into hand movement commands
+- 🧭 Implemented gyroscope/MPU6050-based motion tracking for gesture recognition and wrist movement control
+- ⚙️ Worked with ESP32/Arduino, PCA9685 servo driver and multi-servo actuation for coordinated finger movements
+- 🔄 Developed embedded control logic for finger flexion, extension, grip patterns and wrist movements
+- 🧱 Designed and iterated the prosthetic structure using SolidWorks and 3D printing
+- 🔬 Explored sensor integration, signal processing, actuator control and ergonomic design for affordable assistive robotics
+- 🚀 Next: EMG signal calibration, sensor fusion, real-time gesture classification and adaptive grip control
+- 🟡 Status: in progress
 
 <!-- ADD HERE when ready: demo video link, wiring diagram image, repo link -->
 
@@ -77,7 +90,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,100:FFC857" width="100%" />
 
-### `05 // MORE PROJECTS`
+### `06 // MORE PROJECTS`
 
 🟢 Demonstrated · 🟡 In progress · 🟠 Exploratory
 
@@ -98,7 +111,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,100:FFC857" width="100%" />
 
-### `06 // TECH STACK`
+### `07 // TECH STACK`
 
 **💻 Languages**
 
@@ -122,7 +135,7 @@ Inverse kinematics (DH parameters) · ISO 10218 robot safety
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,100:FFC857" width="100%" />
 
-### `07 // EXPERIENCE`
+### `08 // EXPERIENCE`
 
 - 🛠️ **Intern, BTouch Technologies:** 3D-printed prosthetic devices
 - 🏭 **Intern, Tony Engineering:** industrial engineering exposure
@@ -130,7 +143,7 @@ Inverse kinematics (DH parameters) · ISO 10218 robot safety
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,100:FFC857" width="100%" />
 
-### `08 // ACHIEVEMENTS`
+### `09 // ACHIEVEMENTS`
 
 - 🏆 Winner, Clemovate Hackathon
 - 🇮🇳 Participant: Smart India Hackathon 2025, Yugam Drone Hunt, Astranova Safe Sips
@@ -140,7 +153,7 @@ Inverse kinematics (DH parameters) · ISO 10218 robot safety
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,100:FFC857" width="100%" />
 
-### `09 // LET'S BUILD`
+### `10 // LET'S BUILD`
 
 - 💬 Hiring for robotics, embedded or automation? I'd like to talk.
 - 📧 [danielcharles12210@gmail.com](mailto:danielcharles12210@gmail.com)
